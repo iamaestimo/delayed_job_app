@@ -60,5 +60,5 @@ end
 
 gem "delayed_job_active_record", "~> 4.1"
 
-gem "appsignal", "~> 4.5"
+gem "appsignal", "~> 4.6"
 gem "daemons"
